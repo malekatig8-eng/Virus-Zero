@@ -1,0 +1,12 @@
+{
+    "nom": "Scenario 2",
+    "seed": 2002,
+    "machines": ["A", "B", "C"],
+    "connexions": {
+        "A": ["B", "C"],
+        "B": ["A"],
+        "C": ["A"]
+    },
+    "infectee_depart": "A",
+    "service_prioritaire": "B"
+}
